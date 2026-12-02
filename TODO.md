@@ -18,7 +18,7 @@
 
 ### 1.2 Estrutura de Pastas
 ```
-skills/
+arckhe-skills/
 ├── index.html                    # Landing page
 ├── curso/
 │   ├── trilha1-fundamentos/      # Emerald

@@ -39,7 +39,35 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -727,7 +755,7 @@
           <span class="text-xs text-neutral-500">~35 min</span>
         </div>
         <h3 class="text-2xl font-bold mb-2">🧪 Skills no OpenAI Codex</h3>
-        <p class="text-neutral-400 text-sm">Descubra o sistema de skills do OpenAI Codex. Diretorio .agents/skills/, AGENTS.md, catalogo openai/skills e compatibilidade.</p>
+        <p class="text-neutral-400 text-sm">Descubra o sistema de skills do OpenAI Codex. Diretorio .agents/arckhe-skills/, AGENTS.md, catalogo openai/skills e compatibilidade.</p>
       </div>
 
       <div class="divide-y divide-dark-600">
@@ -750,13 +778,13 @@
           <button onclick="toggleTopic(this)" class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left">
             <span class="w-6 h-6 rounded-full bg-cyan-500/20 text-cyan-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
             <span class="text-lg">📁</span>
-            <div><span class="font-medium">.agents/skills/ Directory</span><span class="text-neutral-500 text-sm ml-2">- Onde colocar skills</span></div>
+            <div><span class="font-medium">.agents/arckhe-skills/ Directory</span><span class="text-neutral-500 text-sm ml-2">- Onde colocar skills</span></div>
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-cyan-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Diretorio .agents/skills/ na raiz do repositorio para skills do Codex.</p></div>
+              <div><span class="text-cyan-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Diretorio .agents/arckhe-skills/ na raiz do repositorio para skills do Codex.</p></div>
               <div><span class="text-cyan-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Estrutura correta de diretorios garante que skills sejam encontradas.</p></div>
-              <div><span class="text-cyan-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">.agents/skills/, directory structure, naming, discovery</p></div>
+              <div><span class="text-cyan-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">.agents/arckhe-skills/, directory structure, naming, discovery</p></div>
             </div>
           </div>
         </div>
@@ -974,7 +1002,7 @@
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
               <div><span class="text-cyan-400 font-semibold">O que e:</span><p class="text-neutral-300 text-sm">Organizacao de diretorios para suportar multiplas plataformas simultaneamente.</p></div>
               <div><span class="text-cyan-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Estrutura correta garante compatibilidade com todos os agentes ao mesmo tempo.</p></div>
-              <div><span class="text-cyan-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">.github/copilot/, .cursor/rules/, .agents/skills/, SKILL.md</p></div>
+              <div><span class="text-cyan-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">.github/copilot/, .cursor/rules/, .agents/arckhe-skills/, SKILL.md</p></div>
             </div>
           </div>
         </div>

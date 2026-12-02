@@ -69,12 +69,12 @@
 6. **🚀 Primeiros Passos**
    - **O que e:** Como comecar: instalar skills existentes vs criar do zero
    - **Por que aprender:** Ter um roadmap claro acelera o aprendizado
-   - **Conceitos-chave:** Diretorio ~/.claude/skills/, .claude/skills/ (projeto)
+   - **Conceitos-chave:** Diretorio ~/.claude/arckhe-skills/, .claude/arckhe-skills/ (projeto)
 
 ### Recursos:
 - [AgentSkills.io - Overview](https://agentskills.io/home)
 - [Anthropic Skills Blog](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
-- [Simon Willison - Skills are awesome](https://simonwillison.net/2025/Oct/16/claude-skills/)
+- [Simon Willison - Skills are awesome](https://simonwillison.net/2025/Oct/16/claude-arckhe-skills/)
 
 ---
 
@@ -177,12 +177,12 @@
    └── resources/        # Opcional - templates, assets
    ```
 
-2. **🏠 Skills Globais (~/.claude/skills/)**
+2. **🏠 Skills Globais (~/.claude/arckhe-skills/)**
    - **O que e:** Skills disponiveis em TODOS os projetos do usuario
    - **Por que aprender:** Ideal para skills de uso geral (code review, TDD, etc.)
    - **Conceitos-chave:** Diretorio home, persistencia, compartilhamento
 
-3. **📂 Skills de Projeto (.claude/skills/)**
+3. **📂 Skills de Projeto (.claude/arckhe-skills/)**
    - **O que e:** Skills especificas de um projeto/repositorio
    - **Por que aprender:** Perfeito para convencoes de time, workflows especificos
    - **Conceitos-chave:** Raiz do projeto, versionamento, contexto local
@@ -511,7 +511,7 @@ brand-identity/
 
 ### Recursos:
 - [AgentSkills Specification](https://agentskills.io/specification)
-- [GitHub - agentskills/agentskills](https://github.com/agentskills/agentskills)
+- [GitHub - agentarckhe-skills/agentskills](https://github.com/agentarckhe-skills/agentskills)
 
 ---
 
@@ -543,7 +543,7 @@ brand-identity/
    ```bash
    git clone --depth 1 https://github.com/anthropics/skills.git /tmp/anthropic-skills && \
    mkdir -p .claude/skills && \
-   cp -r /tmp/anthropic-skills/skills/*/ .claude/skills/ && \
+   cp -r /tmp/anthropic-arckhe-skills/arckhe-skills/*/ .claude/arckhe-skills/ && \
    rm -rf /tmp/anthropic-skills
    ```
 
@@ -561,8 +561,8 @@ brand-identity/
    - **O que e:** Onde colocar skills no Claude Code
    - **Por que aprender:** Local correto garante descoberta
    - **Conceitos-chave:**
-     - Global: `~/.claude/skills/`
-     - Projeto: `.claude/skills/`
+     - Global: `~/.claude/arckhe-skills/`
+     - Projeto: `.claude/arckhe-skills/`
 
 6. **🎯 Skills Incluidas**
    - **O que e:** Skills oficiais: xlsx, pptx, docx, pdf
@@ -804,7 +804,7 @@ brand-identity/
 
 ### Recursos:
 - [Agent Skills API Quickstart](https://docs.claude.com/en/api/skills-guide)
-- [Claude API Docs](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
+- [Claude API Docs](https://platform.claude.com/docs/en/agents-and-tools/agent-arckhe-skills/overview)
 
 ---
 
@@ -1042,12 +1042,12 @@ brand-identity/
    - **Conceitos-chave:** Gemini-powered, agentic development
 
 2. **📁 Estrutura de Skills AntiGravity**
-   - **O que e:** Diretorio `.agent/skills/` (diferente do Claude)
+   - **O que e:** Diretorio `.agent/arckhe-skills/` (diferente do Claude)
    - **Por que aprender:** Compatibilidade cross-platform
    - **Conceitos-chave:**
 
    ```
-   .agent/skills/skill-name/
+   .agent/arckhe-skills/skill-name/
    ├── SKILL.md
    ├── scripts/
    ├── examples/
@@ -1204,7 +1204,7 @@ brand-identity/
 2. **📁 Localizacao de Skills**
    - **O que e:** Onde colocar skills para Gemini CLI
    - **Por que aprender:** Configuracao correta
-   - **Conceitos-chave:** .agent/skills/, deteccao automatica
+   - **Conceitos-chave:** .agent/arckhe-skills/, deteccao automatica
 
 3. **🔄 Compatibilidade com Claude Skills**
    - **O que e:** Skills portaveis entre plataformas
@@ -1228,7 +1228,7 @@ brand-identity/
 
    | Aspecto | Claude Code | Gemini CLI |
    |---------|-------------|------------|
-   | Diretorio | .claude/skills/ | .agent/skills/ |
+   | Diretorio | .claude/arckhe-skills/ | .agent/arckhe-skills/ |
    | Marketplace | /plugin | npx skills |
    | Foco | General purpose | UI/Design forte |
 
@@ -1273,7 +1273,7 @@ brand-identity/
 
    ```markdown
    ### [Folder Name]
-   **Path:** `.agent/skills/[skill-name]/`
+   **Path:** `.agent/arckhe-skills/[skill-name]/`
 
    ### [SKILL.md]
    ---
@@ -1399,9 +1399,9 @@ brand-identity/
 
    | Plataforma | Diretorio Global | Diretorio Projeto |
    |------------|------------------|-------------------|
-   | Claude | ~/.claude/skills/ | .claude/skills/ |
-   | AntiGravity | ~/.agent/skills/ | .agent/skills/ |
-   | Cursor | ~/.cursor/skills/ | .cursor/skills/ |
+   | Claude | ~/.claude/arckhe-skills/ | .claude/arckhe-skills/ |
+   | AntiGravity | ~/.agent/arckhe-skills/ | .agent/arckhe-skills/ |
+   | Cursor | ~/.cursor/arckhe-skills/ | .cursor/arckhe-skills/ |
 
 5. **🧪 Testando Compatibilidade**
    - **O que e:** Verificar que skill funciona em multiplas plataformas
@@ -1491,7 +1491,7 @@ brand-identity/
    ├── .opencode/         # Setup OpenCode
    ├── agents/            # Implementacoes
    ├── commands/          # Comandos
-   ├── skills/            # Biblioteca de skills
+   ├── arckhe-skills/            # Biblioteca de skills
    ├── lib/               # Utilitarios
    ├── hooks/             # Integrações
    └── docs/              # Documentaçêo
@@ -1592,7 +1592,7 @@ brand-identity/
    - **Conceitos-chave:** Branches isolados, contexto limpo
 
 ### Recursos:
-- [GitHub - wshobson/agents error-handling-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md)
+- [GitHub - wshobson/agents error-handling-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/arckhe-skills/error-handling-patterns/SKILL.md)
 
 ---
 
@@ -1802,7 +1802,7 @@ brand-identity/
 1. **💻 Cursor + Skills**
    - **O que e:** Usando skills no Cursor IDE
    - **Por que aprender:** IDE popular para AI coding
-   - **Conceitos-chave:** .cursor/skills/, extensions
+   - **Conceitos-chave:** .cursor/arckhe-skills/, extensions
 
 2. **📝 VS Code + Skills**
    - **O que e:** Skills no Visual Studio Code
@@ -1952,7 +1952,7 @@ brand-identity/
 
 ### Topicos:
 1. **🧪 OpenAI Codex** - Overview da plataforma
-2. **📂 Diretorio .agents/skills/** - Onde colocar skills
+2. **📂 Diretorio .agents/arckhe-skills/** - Onde colocar skills
 3. **📋 AGENTS.md no Codex** - Formato nativo
 4. **📦 Catalogo openai/skills** - Repositorio no GitHub
 5. **🔄 Compatibilidade cross-platform** - Portabilidade
@@ -2117,7 +2117,7 @@ brand-identity/
 ### Repositorios Oficiais
 - [GitHub - anthropics/skills](https://github.com/anthropics/skills)
 - [GitHub - google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-- [GitHub - agentskills/agentskills](https://github.com/agentskills/agentskills)
+- [GitHub - agentarckhe-skills/agentskills](https://github.com/agentarckhe-skills/agentskills)
 
 ### Repositorios Comunitarios
 - [GitHub - obra/superpowers](https://github.com/obra/superpowers)
@@ -2133,8 +2133,8 @@ brand-identity/
 
 ## Artigos Recomendados
 
-- [Simon Willison - Skills are awesome](https://simonwillison.net/2025/Oct/16/claude-skills/)
-- [Inside Claude Code Skills - Mikhail Shilkov](https://mikhail.io/2025/10/claude-code-skills/)
+- [Simon Willison - Skills are awesome](https://simonwillison.net/2025/Oct/16/claude-arckhe-skills/)
+- [Inside Claude Code Skills - Mikhail Shilkov](https://mikhail.io/2025/10/claude-code-arckhe-skills/)
 - [How to Make Skills Activate Reliably - Scott Spence](https://scottspence.com/posts/how-to-make-claude-code-skills-activate-reliably)
 - [Skills vs MCP Comparison](https://intuitionlabs.ai/articles/claude-skills-vs-mcp)
 

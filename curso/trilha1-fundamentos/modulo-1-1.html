@@ -37,7 +37,35 @@
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -348,7 +376,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Anthropic (Claude Code)</h4>
             <p class="text-sm text-neutral-400 mb-3">Plataforma original de skills</p>
-            <p class="text-neutral-300 text-sm">Skills em ~/.claude/skills/ e .claude/skills/. Integracao nativa com Claude Code CLI e Claude.ai Projects. Repositorio oficial: github.com/anthropics/skills</p>
+            <p class="text-neutral-300 text-sm">Skills em ~/.claude/arckhe-skills/ e .claude/arckhe-skills/. Integracao nativa com Claude Code CLI e Claude.ai Projects. Repositorio oficial: github.com/anthropics/skills</p>
           </div>
         </div>
 
@@ -359,7 +387,7 @@
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Google (Gemini CLI / Stitch)</h4>
             <p class="text-sm text-neutral-400 mb-3">Ecossistema Google para skills</p>
-            <p class="text-neutral-300 text-sm">AntiGravity framework com B.L.A.S.T. Protocol. Skills em .agent/skills/. Stitch Skills para integracao visual. Repositorio: github.com/google-labs-code/stitch-skills</p>
+            <p class="text-neutral-300 text-sm">AntiGravity framework com B.L.A.S.T. Protocol. Skills em .agent/arckhe-skills/. Stitch Skills para integracao visual. Repositorio: github.com/google-labs-code/stitch-skills</p>
           </div>
         </div>
 
@@ -487,7 +515,7 @@
           </div>
           <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
             <h4 class="font-semibold text-white mb-2">Instale uma skill</h4>
-            <p class="text-neutral-300 text-sm">Copie uma skill para ~/.claude/skills/ (global) ou .claude/skills/ (projeto). Teste se ativa corretamente.</p>
+            <p class="text-neutral-300 text-sm">Copie uma skill para ~/.claude/arckhe-skills/ (global) ou .claude/arckhe-skills/ (projeto). Teste se ativa corretamente.</p>
           </div>
         </div>
 
@@ -570,7 +598,7 @@
             <span class="text-emerald-400 mt-1">✓</span>
             <div>
               <strong class="text-white">Diretorios</strong>
-              <span class="text-neutral-400"> - ~/.claude/skills/ (global), .claude/skills/ (projeto)</span>
+              <span class="text-neutral-400"> - ~/.claude/arckhe-skills/ (global), .claude/arckhe-skills/ (projeto)</span>
             </div>
           </div>
         </div>
