@@ -413,8 +413,8 @@ brand-identity/
 
    ```markdown
    ## Resources
-   - Design tokens: [`resources/design-tokens.json`](resources/design-tokens.json)
-   - Tech stack rules: [`resources/tech-stack.md`](resources/tech-stack.md)
+   - Design tokens: [`https://linnoff88-dev.github.io/arckhe-skills/`](https://linnoff88-dev.github.io/arckhe-skills/)
+   - Tech stack rules: [`https://linnoff88-dev.github.io/arckhe-skills/`](https://linnoff88-dev.github.io/arckhe-skills/)
    ```
 
 ---
@@ -691,7 +691,7 @@ brand-identity/
    ```
 
 ### Recursos:
-- [doc/cc/SKILL_GENERATOR_PROMPT.md](doc/cc/SKILL_GENERATOR_PROMPT.md)
+- [https://linnoff88-dev.github.io/arckhe-skills/](https://linnoff88-dev.github.io/arckhe-skills/)
 
 ---
 
@@ -847,13 +847,13 @@ brand-identity/
    # Brand Identity & Guidelines
 
    ## For Visual Design & UI Styling
-   Read: [`resources/design-tokens.json`](resources/design-tokens.json)
+   Read: [`https://linnoff88-dev.github.io/arckhe-skills/`](https://linnoff88-dev.github.io/arckhe-skills/)
 
    ## For Coding & Component Implementation
-   Read: [`resources/tech-stack.md`](resources/tech-stack.md)
+   Read: [`https://linnoff88-dev.github.io/arckhe-skills/`](https://linnoff88-dev.github.io/arckhe-skills/)
 
    ## For Copywriting & Content Generation
-   Read: [`resources/voice-tone.md`](resources/voice-tone.md)
+   Read: [`https://linnoff88-dev.github.io/arckhe-skills/`](https://linnoff88-dev.github.io/arckhe-skills/)
    ```
 
 4. **🎨 design-tokens.json**
@@ -917,7 +917,7 @@ brand-identity/
    ```
 
 ### Recursos:
-- [doc/go/2. Brand Design Skill.pdf](doc/go/2.%20Brand%20Design%20Skill%20(1).pdf)
+- [doc/go/2. Brand Design Skill.pdf](https://linnoff88-dev.github.io/arckhe-skills/).pdf)
 
 ---
 
@@ -1084,7 +1084,7 @@ brand-identity/
    - **Conceitos-chave:** Plan-Validate-Execute pattern
 
 ### Recursos:
-- [doc/go/1. AntiGravity Skills Creator.pdf](doc/go/1.%20AntiGravity%20Skills%20Creator%20(2).pdf)
+- [doc/go/1. AntiGravity Skills Creator.pdf](https://linnoff88-dev.github.io/arckhe-skills/).pdf)
 
 ---
 
@@ -1131,7 +1131,7 @@ brand-identity/
    - **Conceitos-chave:** Cloud transfer, cron jobs, webhooks
 
 ### Recursos:
-- [doc/go/anti_gravity_blast_master_prompt_en.md](doc/go/anti_gravity_blast_master_prompt_en%20(2).md)
+- [doc/go/anti_gravity_blast_master_prompt_en.md](https://linnoff88-dev.github.io/arckhe-skills/).md)
 
 ---
 
